@@ -1,0 +1,36 @@
+{
+  "watchlist": ["AAPL", "NVDA", "MSFT", "GOOGL", "TSLA"],
+  "default_timeframe": "D",
+
+  "bias_criteria": {
+    "bullish": [
+      "Price is above the 50 EMA and the 50 EMA is above the 200 EMA (established uptrend)",
+      "Price swept into a demand zone (recent swing low or support) and closed back above the zone (institutional sweep + rejection)",
+      "RSI(14) bounced above 40 after the pullback (momentum recovering, not oversold trap)",
+      "MACD histogram is positive or flipping positive (momentum confirmation)",
+      "Volume on the rejection candle is at least 1.5x the 20-day average (participation proof)"
+    ],
+    "bearish": [
+      "Price is below the 50 EMA and the 50 EMA is below the 200 EMA (established downtrend)",
+      "Price swept above supply and rejected back below (bearish sweep + rejection)",
+      "RSI(14) failed to hold above 50 after a rally attempt",
+      "MACD histogram is negative and declining"
+    ],
+    "neutral": [
+      "Price is chopping around the 50 EMA with no clear sweep + rejection pattern",
+      "RSI is between 45 and 55 with flat MACD histogram",
+      "Volume is below average — wait for a cleaner institutional setup"
+    ]
+  },
+
+  "risk_rules": [
+    "Strategy: long-term call accumulation — buy calls on pullbacks within uptrends only",
+    "Risk 1-2% of account per call trade",
+    "Use 30-60 days to expiration; ATM or 1-2 strikes OTM",
+    "Maximum 2 new call entries per week",
+    "Take profit at 2-3x premium OR close if price closes below 20 EMA (trend break)",
+    "Stop if premium loses 50% of entry value"
+  ],
+
+  "notes": "Daily check only. Troy Millings-style call building: enter after institutional demand-zone sweep + rejection with triple confirmation (RSI + MACD + volume). Do not chase breakouts."
+}

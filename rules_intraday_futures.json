@@ -1,0 +1,38 @@
+{
+  "watchlist": ["CME:ES1!", "CME:NQ1!", "CBOT:YM1!", "ICE:Z1!", "COMEX:GC1!"],
+  "default_timeframe": "10",
+
+  "bias_criteria": {
+    "bullish": [
+      "Daily bias is long: price above daily 50 EMA and daily MACD histogram is positive",
+      "On 10m: price swept below a recent swing low or liquidity pool and closed back above it (bullish sweep + rejection)",
+      "10 EMA is above 20 EMA on 10m after the rejection",
+      "RSI(14) on 10m is above 50 after the rejection",
+      "Volume on the entry candle is above the 20-bar average"
+    ],
+    "bearish": [
+      "Daily bias is short: price below daily 50 EMA and daily MACD histogram is negative",
+      "On 10m: price swept above a recent swing high or liquidity pool and closed back below it (bearish sweep + rejection)",
+      "10 EMA is below 20 EMA on 10m after the rejection",
+      "RSI(14) on 10m is below 50 after the rejection",
+      "Volume on the entry candle is above the 20-bar average"
+    ],
+    "neutral": [
+      "Daily price is near the 50 EMA or daily MACD conflicts with price position — no directional bias",
+      "No clear liquidity sweep + rejection on 10m yet",
+      "Outside trading windows (9:30-11:30 ET or 13:00-15:00 ET) — observe only"
+    ]
+  },
+
+  "risk_rules": [
+    "Account size: $1,000 USD — start with micro contracts (MES, MNQ) while learning",
+    "Stop loss: 20 ticks from entry; profit target: 40 ticks (1:2 risk-reward)",
+    "Maximum 3 trades per day across all instruments",
+    "Trade only during US session windows: 9:30-11:30 ET and 13:00-15:00 ET",
+    "Close all positions by 15:00 ET — no overnight holds",
+    "Trade only in the direction of daily bias — no counter-trend scalps",
+    "Minimum 30 minutes between setups on the same instrument"
+  ],
+
+  "notes": "Ian Dunlap Sniper foundation on 10m execution with institutional sweep + rejection filter. Instruments: ES, NQ, YM, FTSE (ICE:Z1!), Gold (GC). Realistic win-rate target: 65-75% with strict confirmation, not 99%."
+}

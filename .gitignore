@@ -12,3 +12,10 @@ discovery-log.json
 
 # Install-time symlink created by the one-shot setup
 AGENTS.md
+
+.tradingview-mcp/
+
+# Generated morning-brief output (do not commit)
+brief-*.json
+brief-status.json
+morning-brief-*.txt
